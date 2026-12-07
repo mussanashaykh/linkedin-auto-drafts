@@ -1,0 +1,10 @@
+{
+  "source": "rss",
+  "feed": "https://aws.amazon.com/blogs/database/feed/",
+  "title": "Parallel query in Amazon Aurora PostgreSQL and Amazon RDS for PostgreSQL, Part 2: Challenges, monitoring, and best practices",
+  "url": "https://aws.amazon.com/blogs/database/parallel-query-in-amazon-aurora-postgresql-and-amazon-rds-for-postgresql-part-2-challenges-monitoring-and-best-practices/",
+  "created": "2026-12-07 16:15:50+00:00",
+  "text": "Parallel query in Amazon Aurora and Amazon RDS for PostgreSQL is automatic, which can cause CPU saturation and unpredictable performance in production. In Part 2, we cover the challenges, when to enable or disable parallel query, how to monitor it with Amazon CloudWatch Database Insights and PostgreSQL 18 metrics, and best practices for production.",
+  "id": "59b11ab907aab0db32f84aaa88237bae0631a37f",
+  "domain": "aws.amazon.com"
+}
