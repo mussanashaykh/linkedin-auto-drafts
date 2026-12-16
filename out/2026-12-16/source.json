@@ -1,0 +1,10 @@
+{
+  "source": "rss",
+  "feed": "https://aws.amazon.com/blogs/database/feed/",
+  "title": "Converting SQL Server hierarchyid to Aurora PostgreSQL: A migration guide with integrity verification",
+  "url": "https://aws.amazon.com/blogs/database/converting-sql-server-hierarchyid-to-aurora-postgresql-a-migration-guide-with-integrity-verification/",
+  "created": "2026-12-10 18:23:09+00:00",
+  "text": "AWS DMS Schema Conversion flags the SQL Server hierarchyid type as a CRITICAL action item with no PostgreSQL equivalent. This post migrates dbo.uspGetEmployeeManagers to Amazon Aurora PostgreSQL: derive each node's parent, enforce the hierarchy rules as constraints, rewrite the procedure as a depth-safe recursive CTE, and verify parity before cutover.",
+  "id": "da9ca14ef514e15c6c1e2487a19e5ddcd540361d",
+  "domain": "aws.amazon.com"
+}
