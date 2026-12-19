@@ -1,0 +1,10 @@
+{
+  "source": "rss",
+  "feed": "https://aws.amazon.com/blogs/database/feed/",
+  "title": "Announcing Valkey 9.2 for Amazon ElastiCache",
+  "url": "https://aws.amazon.com/blogs/database/announcing-valkey-9-2-for-amazon-elasticache/",
+  "created": "2026-12-16 21:21:54+00:00",
+  "text": "Amazon ElastiCache now supports Valkey 9.2. Valkey 9.2 moves more of the work you build around your cache into the engine with Path Hash, server-side hot key detection, Valkey Search 1.3, and new conditional commands, and it uses less memory for sorted sets and search indexes.",
+  "id": "a26b67fca2397452a220448ccbd0a17a27b386e1",
+  "domain": "aws.amazon.com"
+}
