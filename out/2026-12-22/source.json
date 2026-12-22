@@ -1,0 +1,10 @@
+{
+  "source": "rss",
+  "feed": "https://aws.amazon.com/blogs/database/feed/",
+  "title": "Monitor Amazon RDS for Db2 with CloudWatch Database Insights",
+  "url": "https://aws.amazon.com/blogs/database/monitor-amazon-rds-for-db2-with-cloudwatch-database-insights/",
+  "created": "2026-12-18 20:54:54+00:00",
+  "text": "Turn on Amazon CloudWatch Database Insights for Amazon RDS for Db2 to see database load, top SQL, wait events, Db2 metrics, and slow queries.",
+  "id": "733c23560d9c52adfbc55474838715bb81aa57e6",
+  "domain": "aws.amazon.com"
+}
