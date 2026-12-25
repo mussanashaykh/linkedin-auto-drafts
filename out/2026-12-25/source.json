@@ -1,0 +1,10 @@
+{
+  "source": "rss",
+  "feed": "https://aws.amazon.com/blogs/database/feed/",
+  "title": "Auto scale Amazon ElastiCache for Valkey and Redis OSS on custom metrics",
+  "url": "https://aws.amazon.com/blogs/database/auto-scale-amazon-elasticache-for-valkey-and-redis-oss-on-custom-metrics/",
+  "created": "2026-12-23 21:01:31+00:00",
+  "text": "Scale your Amazon ElastiCache for Valkey and Redis OSS clusters automatically on a custom metric beyond the predefined options. This walkthrough shows how to target-track on the outbound network utilization of each node using Application Auto Scaling, a Lambda-published CloudWatch metric, and a CloudFormation demo environment.",
+  "id": "2f66929bba08ade757f6f03023b18771e95826c8",
+  "domain": "aws.amazon.com"
+}
