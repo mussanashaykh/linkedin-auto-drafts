@@ -1,0 +1,10 @@
+{
+  "source": "rss",
+  "feed": "https://aws.amazon.com/blogs/database/feed/",
+  "title": "Know when to switch Amazon Aurora MySQL-Compatible Edition to Aurora I/O-Optimized",
+  "url": "https://aws.amazon.com/blogs/database/know-when-to-switch-amazon-aurora-mysql-compatible-edition-to-aurora-i-o-optimized/",
+  "created": "2026-12-28 17:00:33+00:00",
+  "text": "Amazon Aurora offers two storage configurations, Aurora Standard and Aurora I/O-Optimized. Learn how to decide whether Aurora I/O-Optimized fits your Amazon Aurora MySQL-Compatible Edition workload, using your Aurora bill and three signals in Amazon CloudWatch and Amazon CloudWatch Database Insights.",
+  "id": "d0915a551d46b299fcf84aa3ecba525d591f9216",
+  "domain": "aws.amazon.com"
+}
