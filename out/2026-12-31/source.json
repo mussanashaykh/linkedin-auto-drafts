@@ -1,0 +1,10 @@
+{
+  "source": "rss",
+  "feed": "https://aws.amazon.com/blogs/database/feed/",
+  "title": "Query Apache Iceberg and Parquet data from Amazon Aurora PostgreSQL",
+  "url": "https://aws.amazon.com/blogs/database/query-apache-iceberg-and-parquet-data-from-amazon-aurora-postgresql/",
+  "created": "2026-12-31 15:41:02+00:00",
+  "text": "Amazon Aurora PostgreSQL can now query Apache Iceberg and Apache Parquet data in place in Amazon S3, Amazon S3 Tables, and the AWS Glue Data Catalog, and join it with live Aurora data in a single SQL statement, with no ETL pipeline and no data copies. This post walks through a fraud-detection scenario end to end.",
+  "id": "56062d5872a369f0f4b4d22f624d0960fb7acc47",
+  "domain": "aws.amazon.com"
+}
