@@ -1,0 +1,10 @@
+{
+  "source": "rss",
+  "feed": "https://aws.amazon.com/blogs/database/feed/",
+  "title": "Keep logical replication slots across RDS for PostgreSQL upgrades",
+  "url": "https://aws.amazon.com/blogs/database/keep-logical-replication-slots-across-rds-for-postgresql-upgrades/",
+  "created": "2026-12-28 16:36:23+00:00",
+  "text": "With PostgreSQL 17, Amazon RDS for PostgreSQL keeps logical replication slots across major version upgrades, so you no longer drop and rebuild them. This post walks through two upgrades from version 17 to 18, using native logical replication and AWS DMS, with replication pipelines staying intact throughout.",
+  "id": "e72f92e11dfb3a6c42824c515b37fc07cece43d8",
+  "domain": "aws.amazon.com"
+}
